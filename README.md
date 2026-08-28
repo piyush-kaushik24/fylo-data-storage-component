@@ -29,7 +29,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [GitHub](https://github.com/piyush-kaushik24/fylo-data-storage-component)
-- Live Site URL: [Fylo data storage component]()
+- Live Site URL: [Fylo data storage component](https://piyush-kaushik24.github.io/fylo-data-storage-component/)
 
 ## My process
 
